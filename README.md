@@ -16,7 +16,7 @@ Safe removal of external drives from the Windows tray. The menu opens instantly,
 
 Get the latest version from the [Releases page](https://github.com/plevko/ejecta/releases/latest):
 
-- **Installer** (`Ejecta-1.0.1.msi`, about 320 KB): installs for your user without admin rights and starts Ejecta. Ejecta starts with Windows from then on; **Options > Start with Windows** in its menu turns that off.
+- **Installer** (`Ejecta-1.0.2.msi`, about 320 KB): installs for your user without admin rights and starts Ejecta. Ejecta starts with Windows from then on; **Options > Start with Windows** in its menu turns that off.
 
 **"Windows protected your PC":** Ejecta isn't signed with a paid code-signing certificate, so Windows SmartScreen warns about it at first. Click **More info**, then **Run anyway**. Each release lists the SHA-256 checksum of the installer and a VirusTotal scan, so you can check the file you downloaded.
 
